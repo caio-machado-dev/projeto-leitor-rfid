@@ -1,0 +1,19 @@
+# Ignorar banco de dados SQLite
+access_control.db
+
+# Ignorar arquivos de cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignorar arquivos de ambiente virtual
+venv/
+.env
+
+# Ignorar arquivos temporários
+*.swp
+*.swo
+
+# Ignorar logs
+*.log
